@@ -2,6 +2,6 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
+Route::get('/sobre', function () {
+    return 'Éssa é a pagina sobre do teste git';
 });
